@@ -51,6 +51,7 @@ import java.io.IOException;
 import java.util.List;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
+import java.util.concurrent.TimeUnit;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
@@ -66,6 +67,7 @@ public final class Main extends Application {
     private DisplayStage fullScreenWindow;
     private DisplayStage stageWindow;
     private Dialog gstreamerWarningDialog;
+    private ExecutorService backgroundExecutor;
 
     public static void main(String[] args) {
         Application.launch(args);
@@ -98,7 +100,7 @@ public final class Main extends Application {
         } catch (Exception ex) {
             LOGGER.log(Level.INFO, "Couldn't set icon, probably an unsupported platform and nothing to worry about: {0}", ex.getMessage());
         }
-        ExecutorService backgroundExecutor = Executors.newSingleThreadExecutor();
+        backgroundExecutor = Executors.newSingleThreadExecutor();
 
         new Thread(() -> {
             try {
@@ -331,6 +333,21 @@ public final class Main extends Application {
                 });
             }
         }).start();
+    }
+
+    @Override
+    public void stop() {
+        if (backgroundExecutor != null) {
+            backgroundExecutor.shutdown();
+            try {
+                if (!backgroundExecutor.awaitTermination(5, TimeUnit.SECONDS)) {
+                    backgroundExecutor.shutdownNow();
+                }
+            } catch (InterruptedException ex) {
+                backgroundExecutor.shutdownNow();
+                Thread.currentThread().interrupt();
+            }
+        }
     }
 
     /**
