@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Augustine of Hippo",
+    "soteriologia": "Emphasis on original sin and the necessity of divine grace for salvation",
+    "chrystologia": "Affirmed Christ's full divinity and humanity",
+    "eklezjologia": "Church as the City of God, sacramental and hierarchical",
+    "trynitologia": "Analogies from the human mind to explain the Trinity",
+    "country": "North Africa",
+    "eschatologia": "Contrast between the City of God and the earthly city"
+  },
+  {
+    "name": "Thomas Aquinas",
+    "soteriologia": "Harmony of grace and free will in the salvation process",
+    "chrystologia": "Hypostatic union and satisfaction theory of atonement",
+    "eklezjologia": "Hierarchical church administering sacramental grace",
+    "trynitologia": "Processions and relations within the Godhead",
+    "country": "Italy",
+    "eschatologia": "Beatific vision as humanity's final end"
+  },
+  {
+    "name": "Martin Luther",
+    "soteriologia": "Justification by faith alone and the bondage of the will",
+    "chrystologia": "Theology of the cross and communicatio idiomatum",
+    "eklezjologia": "Priesthood of all believers and reliance on Scripture",
+    "trynitologia": "Classical Nicene understanding of the Trinity",
+    "country": "Germany",
+    "eschatologia": "Focus on Christ's return rather than speculative timelines"
+  },
+  {
+    "name": "John Calvin",
+    "soteriologia": "Predestination and irresistible grace",
+    "chrystologia": "Union with Christ as mediator",
+    "eklezjologia": "Presbyterian church governance and discipline",
+    "trynitologia": "Reformed reading of Nicene doctrine",
+    "country": "France/Switzerland",
+    "eschatologia": "Covenant theology and hope in resurrection"
+  },
+  {
+    "name": "Karl Barth",
+    "soteriologia": "Universal election in Christ and primacy of grace",
+    "chrystologia": "Christ as the center of divine revelation",
+    "eklezjologia": "Church as witness to the Word of God",
+    "trynitologia": "God revealed in three modes of being",
+    "country": "Switzerland",
+    "eschatologia": "Jesus Christ as the eschaton of history"
+  },
+  {
+    "name": "Dietrich Bonhoeffer",
+    "soteriologia": "Costly grace and participation in Christ's suffering",
+    "chrystologia": "\"Christ existing as community\"",
+    "eklezjologia": "Church-community shaped by discipleship",
+    "trynitologia": "Relational understanding of the Trinity",
+    "country": "Germany",
+    "eschatologia": "Hope grounded in resurrection amid present discipleship"
+  },
+  {
+    "name": "Irenaeus of Lyons",
+    "soteriologia": "Recapitulation of humanity in Christ",
+    "chrystologia": "Incarnation restores the image of God",
+    "eklezjologia": "Apostolic succession preserves true teaching",
+    "trynitologia": "Economic Trinity revealing the immanent Trinity",
+    "country": "Asia Minor/Gaul",
+    "eschatologia": "Millennial reign and restoration of creation"
+  },
+  {
+    "name": "Athanasius of Alexandria",
+    "soteriologia": "The Word became flesh to deify humanity",
+    "chrystologia": "Homoousios—Son consubstantial with the Father",
+    "eklezjologia": "Defense of orthodox faith against Arianism",
+    "trynitologia": "Co-equality of Father, Son and Spirit",
+    "country": "Egypt",
+    "eschatologia": "Victory over death and participation in divine life"
+  },
+  {
+    "name": "Origen of Alexandria",
+    "soteriologia": "Spiritual ascent and eventual restoration of all things",
+    "chrystologia": "Eternal generation of the Son",
+    "eklezjologia": "Allegorical interpretation and spiritual church",
+    "trynitologia": "Hierarchical yet unified Trinity",
+    "country": "Egypt",
+    "eschatologia": "Apokatastasis—final restoration of creation"
+  },
+  {
+    "name": "Anselm of Canterbury",
+    "soteriologia": "Satisfaction theory of atonement",
+    "chrystologia": "Cur Deus Homo—the necessity of the God-man",
+    "eklezjologia": "Monastic and scholastic view of the church",
+    "trynitologia": "Rational exploration of the Trinity",
+    "country": "Italy/England",
+    "eschatologia": "Beatific vision of God"
+  },
+  {
+    "name": "John Wesley",
+    "soteriologia": "Prevenient grace and pursuit of holiness",
+    "chrystologia": "Assurance through personal relationship with Christ",
+    "eklezjologia": "Methodist societies fostering spiritual growth",
+    "trynitologia": "Classical trinitarian belief",
+    "country": "England",
+    "eschatologia": "Expectation of sanctification leading to new creation"
+  },
+  {
+    "name": "Tertullian",
+    "soteriologia": "Moral rigorism and emphasis on repentance",
+    "chrystologia": "First to articulate \"one substance, three persons\"",
+    "eklezjologia": "Strict church discipline and purity",
+    "trynitologia": "Coined terminology for the Trinity",
+    "country": "Carthage",
+    "eschatologia": "Imminent expectation influenced by Montanism"
+  },
+  {
+    "name": "John Chrysostom",
+    "soteriologia": "Repentance and charitable works as response to grace",
+    "chrystologia": "Balanced view of Christ's two natures",
+    "eklezjologia": "Liturgy and social justice within the church",
+    "trynitologia": "Nicene orthodoxy",
+    "country": "Antioch/Constantinople",
+    "eschatologia": "Moral preparation for final judgment"
+  },
+  {
+    "name": "Francis of Assisi",
+    "soteriologia": "Imitation of Christ through poverty and humility",
+    "chrystologia": "Focus on the suffering and humble Christ",
+    "eklezjologia": "Reform of the church via evangelical poverty",
+    "trynitologia": "Mystical devotion to the Triune God",
+    "country": "Italy",
+    "eschatologia": "Joyful anticipation of heavenly union"
+  }
+]

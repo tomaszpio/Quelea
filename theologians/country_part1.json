@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Augustine of Hippo",
+    "country": "North Africa"
+  },
+  {
+    "name": "Thomas Aquinas",
+    "country": "Italy"
+  },
+  {
+    "name": "Martin Luther",
+    "country": "Germany"
+  },
+  {
+    "name": "John Calvin",
+    "country": "France/Switzerland"
+  },
+  {
+    "name": "Karl Barth",
+    "country": "Switzerland"
+  },
+  {
+    "name": "Dietrich Bonhoeffer",
+    "country": "Germany"
+  },
+  {
+    "name": "Irenaeus of Lyons",
+    "country": "Asia Minor/Gaul"
+  },
+  {
+    "name": "Athanasius of Alexandria",
+    "country": "Egypt"
+  },
+  {
+    "name": "Origen of Alexandria",
+    "country": "Egypt"
+  },
+  {
+    "name": "Anselm of Canterbury",
+    "country": "Italy/England"
+  },
+  {
+    "name": "John Wesley",
+    "country": "England"
+  },
+  {
+    "name": "Tertullian",
+    "country": "Carthage"
+  },
+  {
+    "name": "John Chrysostom",
+    "country": "Antioch/Constantinople"
+  },
+  {
+    "name": "Francis of Assisi",
+    "country": "Italy"
+  }
+]
